@@ -1,0 +1,55 @@
+ body {
+      margin: 0;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      min-height: 100vh;
+      background: #f5f5f5;
+      font-family: Arial, sans-serif;
+      padding: 20px;
+    }
+    .quadrado {
+      width: 600px;
+      background: #fff;
+      border: 2px solid #333;
+      border-radius: 8px;
+      padding: 16px;
+      box-sizing: border-box;
+    }
+    .topico {
+      border-bottom: 1px solid #ddd;
+      padding: 10px 0;
+    }
+    .topico:last-child {
+      border-bottom: none;
+    }
+    .titulo {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 1.1em;
+    }
+    .titulo img.icon {
+      width: 20px;
+      height: 20px;
+      transition: transform 0.3s;
+    }
+    .conteudo {
+      display: none;
+      margin-top: 10px;
+      color: #444;
+    }
+    .conteudo img {
+      max-width: 25%;
+      height: auto;
+      margin: 10px 0;
+      border-radius: 4px;
+    }
+    .ativo .conteudo {
+      display: block;
+    }
+    .ativo .titulo img.icon {
+      transform: rotate(90deg);
+    }

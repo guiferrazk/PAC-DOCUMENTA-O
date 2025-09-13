@@ -1,0 +1,402 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <title>Documentação com Dropdown</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="quadrado">
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>Integrantes</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <p>Guilherme Ferraz | Natan Valente | Mario Volpato | Laura Meier | Amanda Specht</p>
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>BlackBoard UNO R3</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <p>BlackBoard é responsavel por processar a informação do codigo e controlar as portas para executar o que foi codificado.</p>
+     
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>WorkPlate 400</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> WorkPlate</li>
+          <li><strong>Símbolo:</strong> Não possui</li>
+          <li><strong>Uso:</strong> Base de montagem e fixação dos componentes</li>
+          <li><strong>Valores:</strong> –</li>
+          <li><strong>Pinagem:</strong> –</li>
+          <li><strong>Polaridade:</strong> –</li>
+        </ul>
+      
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>Protoboard de 400 Pontos</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> Protoboard</li>
+          <li><strong>Símbolo:</strong> Não possui</li>
+          <li><strong>Uso:</strong> Montar circuitos sem solda</li>
+          <li><strong>Valores:</strong> 400 pontos</li>
+          <li><strong>Pinagem:</strong> –</li>
+          <li><strong>Polaridade:</strong> –</li>
+        </ul>
+       
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>Garra Ant</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> Garra articulada</li>
+          <li><strong>Símbolo:</strong> Não possui</li>
+          <li><strong>Uso:</strong> Suporte para segurar componentes/fios</li>
+          <li><strong>Valores:</strong> –</li>
+          <li><strong>Pinagem:</strong> –</li>
+          <li><strong>Polaridade:</strong> –</li>
+        </ul>
+      
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>LED RGB</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> LED RGB</li>
+          <li><strong>Símbolo:</strong> LED (com três anodos/cátodos)</li>
+          <li><strong>Uso:</strong> Emissão de cores (mistura de R, G, B)</li>
+          <li><strong>Valores:</strong> Tensão direta: 2V (R), 3V (G/B)</li>
+          <li><strong>Pinagem:</strong> 4 pinos (R, G, B, comum)</li>
+          <li><strong>Polaridade:</strong> Sim (ânodo comum ou cátodo comum)</li>
+        </ul>
+       
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>LEDs Vermelhos</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> LED vermelho</li>
+          <li><strong>Símbolo:</strong> LED</li>
+          <li><strong>Uso:</strong> Indicador visual</li>
+          <li><strong>Valores:</strong> ~2V, 20mA</li>
+          <li><strong>Pinagem:</strong> 2 pinos (ânodo +, cátodo -)</li>
+          <li><strong>Polaridade:</strong> Sim</li>
+        </ul>
+       
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>Micro Servo Motor</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> Micro Servo</li>
+          <li><strong>Símbolo:</strong> Motor</li>
+          <li><strong>Uso:</strong> Movimentação angular controlada (0°–180°)</li>
+          <li><strong>Valores:</strong> Alimentação 4,8–6V</li>
+          <li><strong>Pinagem:</strong> 3 fios (VCC, GND, sinal)</li>
+          <li><strong>Polaridade:</strong> Sim</li>
+        </ul>
+       
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>Chaves Momentâneas</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> Push Button</li>
+          <li><strong>Símbolo:</strong> Interruptor momentâneo</li>
+          <li><strong>Uso:</strong> Entrada de comando por pressão</li>
+          <li><strong>Valores:</strong> Corrente baixa (~50mA)</li>
+          <li><strong>Pinagem:</strong> 2 ou 4 pinos</li>
+          <li><strong>Polaridade:</strong> Não</li>
+        </ul>
+       
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>Jumpers M/F</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> Jumpers macho-fêmea</li>
+          <li><strong>Símbolo:</strong> Não possui</li>
+          <li><strong>Uso:</strong> Fazer conexões entre Arduino e protoboard</li>
+          <li><strong>Valores:</strong> –</li>
+          <li><strong>Pinagem:</strong> 2 terminais (M e F)</li>
+          <li><strong>Polaridade:</strong> Não</li>
+        </ul>
+       
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>Sensor de Temperatura e Umidade DHT11</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> DHT11</li>
+          <li><strong>Símbolo:</strong> Sensor T/H</li>
+          <li><strong>Uso:</strong> Medir temperatura e umidade</li>
+          <li><strong>Valores:</strong> T: 0–50 °C, H: 20–90%</li>
+          <li><strong>Pinagem:</strong> 4 pinos (VCC, DATA, NC, GND)</li>
+          <li><strong>Polaridade:</strong> Sim</li>
+        </ul>
+        
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>CI 4511</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <p>Explicação do segundo componente. Você pode incluir quantas imagens quiser aqui.</p>
+      
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>Buzzer</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> Buzzer piezoelétrico</li>
+          <li><strong>Símbolo:</strong> Alto-falante simplificado</li>
+          <li><strong>Uso:</strong> Gerar sons/alertas</li>
+          <li><strong>Valores:</strong> 3–5V</li>
+          <li><strong>Pinagem:</strong> 2 pinos</li>
+          <li><strong>Polaridade:</strong> Sim (no ativo), não no passivo</li>
+        </ul>
+        
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>LEDs Amarelos</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> LED amarelo</li>
+          <li><strong>Símbolo:</strong> LED</li>
+          <li><strong>Uso:</strong> Indicador visual</li>
+          <li><strong>Valores:</strong> ~2V, 20mA</li>
+          <li><strong>Pinagem:</strong> 2 pinos</li>
+          <li><strong>Polaridade:</strong> Sim</li>
+        </ul>
+      
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>Módulo Joystick</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> Joystick analógico</li>
+          <li><strong>Símbolo:</strong> Potenciômetro duplo + botão</li>
+          <li><strong>Uso:</strong> Controle de movimento em 2 eixos</li>
+          <li><strong>Valores:</strong> Resistência interna ~10kΩ</li>
+          <li><strong>Pinagem:</strong> 5 pinos (VCC, GND, VRx, VRy, SW)</li>
+          <li><strong>Polaridade:</strong> Sim</li>
+        </ul>
+       
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>Knob para Potenciômetro / Potenciômetro 10kΩ</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> Potenciômetro 10kΩ</li>
+          <li><strong>Símbolo:</strong> Potenciômetro</li>
+          <li><strong>Uso:</strong> Ajustar resistência/entrada analógica</li>
+          <li><strong>Valores:</strong> 10kΩ</li>
+          <li><strong>Pinagem:</strong> 3 pinos (VCC, GND, sinal)</li>
+          <li><strong>Polaridade:</strong> Não</li>
+        </ul>
+        
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>Mini Laser</span>
+        
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> Laser módulo</li>
+          <li><strong>Símbolo:</strong> Diodo laser</li>
+          <li><strong>Uso:</strong> Emissão de feixe de luz concentrado</li>
+          <li><strong>Valores:</strong> 5V</li>
+          <li><strong>Pinagem:</strong> 2 pinos (VCC, GND)</li>
+          <li><strong>Polaridade:</strong> Sim</li>
+        </ul>
+        <img src="https://via.placeholder.com/300x150" alt="Outra imagem de exemplo">
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>Display de Segmentos</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <p>Explicação do segundo componente. Você pode incluir quantas imagens quiser aqui.</p>
+       
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>Resistores 10kΩ</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> Resistor 10kΩ</li>
+          <li><strong>Símbolo:</strong> Resistor</li>
+          <li><strong>Uso:</strong> Divisor de tensão, pull-up/pull-down</li>
+          <li><strong>Valores:</strong> 10kΩ</li>
+          <li><strong>Pinagem:</strong> 2 pinos</li>
+          <li><strong>Polaridade:</strong> Não</li>
+        </ul>
+        
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>LED Alto Brilho</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> LED alto brilho</li>
+          <li><strong>Símbolo:</strong> LED</li>
+          <li><strong>Uso:</strong> Iluminação/indicação forte</li>
+          <li><strong>Valores:</strong> ~3V, 20mA</li>
+          <li><strong>Pinagem:</strong> 2 pinos</li>
+          <li><strong>Polaridade:</strong> Sim</li>
+        </ul>
+       
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>Sensor Ultrassônico</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> HC-SR04</li>
+          <li><strong>Símbolo:</strong> Emissor/receptor de som</li>
+          <li><strong>Uso:</strong> Medir distâncias com ultrassom</li>
+          <li><strong>Valores:</strong> 2cm–4m</li>
+          <li><strong>Pinagem:</strong> 4 pinos (VCC, Trig, Echo, GND)</li>
+          <li><strong>Polaridade:</strong> Sim</li>
+        </ul>
+        
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>Cabo USB</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> Cabo USB A/B</li>
+          <li><strong>Símbolo:</strong> Conector USB</li>
+          <li><strong>Uso:</strong> Alimentar e programar o Arduino</li>
+          <li><strong>Valores:</strong> 5V, até 500mA</li>
+          <li><strong>Pinagem:</strong> 4 vias (VCC, GND, D+, D–)</li>
+          <li><strong>Polaridade:</strong> Sim</li>
+        </ul>
+        
+      </div>
+    </div>
+
+    <div class="topico">
+      <div class="titulo" onclick="toggleTopico(this)">
+        <span>Chave Phillips</span>
+        <img class="icon" src="https://cdn-icons-png.flaticon.com/512/32/32195.png" alt="Seta">
+      </div>
+      <div class="conteudo">
+        <ul>
+          <li><strong>Nome:</strong> Chave Phillips</li>
+          <li><strong>Símbolo:</strong> Não possui</li>
+          <li><strong>Uso:</strong> Apertar/soltar parafusos</li>
+          <li><strong>Valores:</strong> –</li>
+          <li><strong>Pinagem:</strong> –</li>
+          <li><strong>Polaridade:</strong> –</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function toggleTopico(el) {
+      const topico = el.parentElement;
+      topico.classList.toggle('ativo');
+    }
+  </script>
+</body>
+</html>
